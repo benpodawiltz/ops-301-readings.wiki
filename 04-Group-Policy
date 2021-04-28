@@ -2,7 +2,7 @@
 > Group Policy is a feature of windows that facilitates a wide variey of advanced settings administrators can use to control the working enviornment of users and computer accounts in Active Directory
 
 1. A centralized system to manage and configure OS, applications, and user's settings
-2. Can enable you to increase security of user's computers and helf defedn against inside threats and external attacks
+2. Can enable you to increase security of user's computers and help defend against inside threats and external attacks
 
 
 ## What is a Group Policy Object? (GPO)
@@ -10,14 +10,14 @@
 2. Associatecd with single or numerous Active Directory conatianers, including sites, domains, or organizational units (OUs)
 3. MMC allows users to create GPOs that define registry-based policies, security options, software installation and more.
 4. AD applies GPSs in the same, logical order; local policies, site policies, domain policies and OU policies.
-5. GPos nested in OUs work from the OU closest to the root firsta nd outwards from there
+5. GPos nested in OUs work from the OU closest to the root first and outwards from there
 
 ## Should you use Group Policy?
 1. Yes if you want to ensure that data and core IT infrastructure is set up in a secure way.
-2. Windows out of the box is not secure
+2. Windows out of the box is not secure.
 3. Most gaps in security can be addressed using GPOs.
-4. GPOs can help implement a policy of least priviledge wehrer your users only have the permissions they require to do the job
-5. Disabling local administrators rights globally in your network and grant admin priviledges based on roles
+4. GPOs can help implement a policy of least priviledge where your users only have the permissions they require to do the job.
+5. Disabling local administrators rights globally in your network and grant admin priviledges based on roles.
 6. Group Policies can diable outdated protocols, prevent users from making certain changes.
 
 ## Benefits of Group Policy
