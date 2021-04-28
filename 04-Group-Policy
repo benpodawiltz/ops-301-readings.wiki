@@ -30,4 +30,5 @@
 2. Updates every 90 to 120 minutes between a 0 minute to 45 day window. __If you specify 0 minutes, by default the GPOs will attempt to update every 7 seconds, choking network traffic__
 3. GPOs not immune to cyber attacks. GP audting and monitoring solution needed to detect lateral traffic across the network.
 
+
 [Source:https://www.lepide.com/blog/what-is-group-policy-gpo-and-what-role-does-it-play-in-data-security/ ]
