@@ -29,3 +29,5 @@
     * Software-only all in one load balancer, web server, API gateway and reverse proxy taht is designed for cloud-native architectures, - Plus delivers enterprise-grade capabilities robust reliability and security
     * Because its a multifunctional took it can minimize the amount of tooling and configuration: documentation, support, eBooks, webinars, videos
     * Keeps evolving - forefront of the development of the modern web. NGINX Pluse keeps adding features to enable flawless application delivery, JavaScript customized for NGNIX, to support dynamic modules. Stay on the cutting edge of performance with NGINX Plus
+
+    Source: https://www.nginx.com/resources/glossary/nginx/
