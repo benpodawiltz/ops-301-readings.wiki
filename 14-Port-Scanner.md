@@ -116,3 +116,29 @@
 
 
 Source: https://www.varonis.com/blog/port-scanning-techniques/
+
+
+# Diversity and Inclusion Readings
+
+## When Women Stopped Coding?
+
+Summary: 
+    - The narrative that "computers are for boys" came when early personal computers started showing up in homes. Women studying computer science started falling at roughly the same time. Often some families did not have personal computers at home so it delayed exposure for those who found computing through the classroom
+
+    source: https://www.npr.org/sections/money/2014/10/21/357629765/when-women-stopped-coding
+
+## Diversity in Tech Breakdown
+Summary:
+    - males make up the largest percent of the workforce 
+    - ethnicially, whites make up the largest percent of the workforce
+    - followed by Asian, then Latinos, and then Blacks
+    - followed by Muli and Other catagories according to the table
+    Source: https://informationisbeautiful.net/visualizations/diversity-in-tech/
+## Why Diversity Matters
+> Starts from the top down
+1. Diverse teams are smarter and more creative - different ways of seeing problems to solve a problem
+2. Diverse companies perform better - miss out on talent pool if no diversity from applicants
+3. Diverse companies can better serve a diverse user base
+4. Its the right thing to do
+
+Source:https://www.usatoday.com/story/tech/columnist/2015/07/21/why-diversity-matters-your-tech-company/30419871/
